@@ -1,0 +1,7 @@
+{
+  "name": "reclamosApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
